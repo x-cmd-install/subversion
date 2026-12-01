@@ -14,15 +14,25 @@ x install subversion
 
 ## Code insight
 
-Total: **723,177** lines of code across **1302** files in the top 5 languages.
+Total: **723,279** lines of code across **1302** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 411,934 | 81,076 | 78,565 | 576 |
+| C | 412,036 | 81,084 | 78,580 | 576 |
 | Python | 134,338 | 28,813 | 28,266 | 266 |
 | CHeader | 37,050 | 55,262 | 11,640 | 278 |
 | Svg | 31,509 | 6 | 5 | 7 |
 | Java | 24,978 | 19,406 | 5,077 | 175 |
+
+## OpenSSF Scorecard
+
+Overall score: **4.5 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -35,37 +45,18 @@ Total: **723,177** lines of code across **1302** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 3 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 61716
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 3 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 61719
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 4 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 17 |
-| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 0 | 80 |
-| 360d | 2025-12-05 | 0 | 0 | 0 | 0 | 0 | 358 |
-| last720d | 2024-12-10 | 0 | 0 | 3 | 0 | 0 | 854 |
-
-## Distribution status
-
-Reported by **493** distros on [repology.org](https://repology.org/project/subversion). **41** are ✅ on the latest upstream release, **309** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.15.0` | ✅ latest |
-| Debian 14 | `1.14.5` | ⚠️ outdated |
-| Debian 13 | `1.14.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.14.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.14.3` | ⚠️ outdated |
-| Arch | `1.14.5` | ⚠️ outdated |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `1.15.0` | ✅ latest |
-| Nix unstable | `1.14.5` | ⚠️ outdated |
-| Void | `1.14.5` | ⚠️ outdated |
-| Alpine edge | `1.14.5` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.14.5` | ⚠️ outdated |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 6 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 19 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 82 |
+| 360d | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 360 |
+| last720d | 2024-12-11 | 0 | 0 | 3 | 0 | 0 | 856 |
 
 ## Improve this data
 
@@ -76,4 +67,4 @@ Install metadata for subversion lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:42:55Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:15:21Z._
