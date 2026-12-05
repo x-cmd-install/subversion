@@ -51,12 +51,31 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 0 | 0 | 3 | 0 | 0 | 857 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 6 |
+| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 19 |
+| last180d | 2026-06-08 | 0 | 0 | 0 | 0 | 0 | 82 |
+| 360d | 2025-12-10 | 0 | 0 | 0 | 0 | 0 | 360 |
+| last720d | 2024-12-15 | 0 | 0 | 3 | 0 | 0 | 857 |
+
+## Distribution status
+
+Reported by **490** distros on [repology.org](https://repology.org/project/subversion). **46** are ✅ on the latest upstream release, **302** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.15.0` | ✅ latest |
+| Debian 14 | `1.15.0` | ✅ latest |
+| Debian 13 | `1.14.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.14.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.14.3` | ⚠️ outdated |
+| Arch | `1.14.5` | ⚠️ outdated |
+| Homebrew | `1.15.0` | ✅ latest |
+| Fedora rawhide | `1.15.0` | ✅ latest |
+| Nix unstable | `1.14.5` | ⚠️ outdated |
+| Void | `1.14.5` | ⚠️ outdated |
+| Alpine edge | `1.14.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.14.5` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -67,4 +86,4 @@ Install metadata for subversion lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:52:11Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:06:33Z._
