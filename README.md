@@ -14,13 +14,13 @@ x install subversion
 
 ## Code insight
 
-Total: **723,280** lines of code across **1302** files in the top 5 languages.
+Total: **723,454** lines of code across **1302** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 412,037 | 81,084 | 78,580 | 576 |
+| C | 412,159 | 81,085 | 78,606 | 576 |
 | Python | 134,338 | 28,813 | 28,266 | 266 |
-| CHeader | 37,050 | 55,262 | 11,640 | 278 |
+| CHeader | 37,102 | 55,320 | 11,653 | 278 |
 | Svg | 31,509 | 6 | 5 | 7 |
 | Java | 24,978 | 19,406 | 5,077 | 175 |
 
@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 653 · **Forks**: 201 · **Open issues**: 0 · **Contributors**: 36
+- **Stars**: 654 · **Forks**: 201 · **Open issues**: 0 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 3 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 61720
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 3 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 61724
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 5 |
-| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 19 |
-| last180d | 2026-06-09 | 0 | 0 | 0 | 0 | 0 | 82 |
-| 360d | 2025-12-11 | 0 | 0 | 0 | 0 | 0 | 348 |
-| last720d | 2024-12-16 | 0 | 0 | 3 | 0 | 0 | 857 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 7 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 21 |
+| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 84 |
+| 360d | 2025-12-13 | 0 | 0 | 0 | 0 | 0 | 350 |
+| last720d | 2024-12-18 | 0 | 0 | 3 | 0 | 0 | 860 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for subversion lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:44:27Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:33:51Z._
