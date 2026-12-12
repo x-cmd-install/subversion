@@ -14,13 +14,13 @@ x install subversion
 
 ## Code insight
 
-Total: **723,545** lines of code across **1304** files in the top 5 languages.
+Total: **723,561** lines of code across **1304** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 412,220 | 81,086 | 78,614 | 576 |
+| C | 412,235 | 81,088 | 78,617 | 576 |
 | Python | 134,338 | 28,813 | 28,266 | 266 |
-| CHeader | 37,139 | 55,377 | 11,661 | 280 |
+| CHeader | 37,140 | 55,377 | 11,661 | 280 |
 | Svg | 31,509 | 6 | 5 | 7 |
 | Java | 24,978 | 19,406 | 5,077 | 175 |
 
@@ -45,18 +45,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 3 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 61757
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 3 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 61763
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 13 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 14 |
-| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 28 |
-| last180d | 2026-06-14 | 0 | 0 | 0 | 0 | 0 | 91 |
-| 360d | 2025-12-16 | 0 | 0 | 0 | 0 | 0 | 357 |
-| last720d | 2024-12-21 | 0 | 0 | 3 | 0 | 0 | 893 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 15 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 16 |
+| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 30 |
+| last180d | 2026-06-15 | 0 | 0 | 0 | 0 | 0 | 93 |
+| 360d | 2025-12-17 | 0 | 0 | 0 | 0 | 0 | 359 |
+| last720d | 2024-12-22 | 0 | 0 | 3 | 0 | 0 | 896 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for subversion lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:24:12Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:33:02Z._
