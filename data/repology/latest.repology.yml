@@ -1,8 +1,29 @@
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
-  version: 1.6.1
-  origversion: 1.6.1-1
+  version: 1.5.4
+  origversion: 1.5.4-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: subversion
+  visiblename: subversion
+  version: 1.6.13
+  origversion: 1.6.13-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: subversion
+  visiblename: subversion
+  version: 1.6.5
+  origversion: 1.6.5-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: subversion
+  visiblename: subversion
+  version: 1.7.0
+  origversion: 1.7.0-2
   status: legacy
   vulnerable: true
 - repo: aixtoolbox
@@ -16,26 +37,6 @@
     - ASL 2.0
   categories:
     - Utilities/System
-- repo: aix_osp
-  srcname: subversion
-  visiblename: subversion
-  version: 1.6.13
-  origversion: 1.6.13-1
-  status: legacy
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: subversion
-  binname: perl-subversion
-  visiblename: perl-subversion
-  version: 1.14.5
-  origversion: 1.14.5-r0
-  status: outdated
-  summary: Perl bindings to subversion
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause
 - repo: alpine_3_18
   subrepo: main
   srcname: subversion
@@ -257,15 +258,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0 AND BSD-2-Clause
-- repo: chromebrew
-  srcname: subversion
-  visiblename: subversion
-  version: 1.15.0
-  origversion: null
-  status: newest
-  summary: Subversion is an open source version control system.
-  licenses:
-    - Apache-2.0, BSD, MIT, BSD-2, FSFAP and unicode
 - repo: alpine_3_19
   subrepo: main
   srcname: subversion
@@ -496,6 +488,19 @@
   origversion: 1.14.5-r0
   status: outdated
   summary: Apache httpd module for subversion server
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: main
+  srcname: subversion
+  binname: perl-subversion
+  visiblename: perl-subversion
+  version: 1.14.5
+  origversion: 1.14.5-r0
+  status: outdated
+  summary: Perl bindings to subversion
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -1203,17 +1208,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0 AND BSD-2-Clause
-- repo: chimera
-  subrepo: main
-  srcname: subversion
-  binname: subversion-perl-man
-  visiblename: subversion-perl-man
-  version: 1.14.5
-  origversion: 1.14.5-r2
-  status: outdated
-  summary: Centralized version control system (Perl bindings) (manual pages)
-  licenses:
-    - Apache-2.0
 - repo: alt_p11
   srcname: subversion
   binnames:
@@ -1310,17 +1304,6 @@
   origversion: 1.14.5-6
   status: outdated
   summary: A Modern Concurrent Version Control System
-  licenses:
-    - Apache-2.0
-- repo: chimera
-  subrepo: main
-  srcname: subversion
-  binname: subversion-tools
-  visiblename: subversion-tools
-  version: 1.14.5
-  origversion: 1.14.5-r2
-  status: outdated
-  summary: Centralized version control system (extra tools)
   licenses:
     - Apache-2.0
 - repo: centos_stream_10
@@ -1483,6 +1466,37 @@
   summary: Centralized version control system (Perl bindings)
   licenses:
     - Apache-2.0
+- repo: chimera
+  subrepo: main
+  srcname: subversion
+  binname: subversion-perl-man
+  visiblename: subversion-perl-man
+  version: 1.14.5
+  origversion: 1.14.5-r2
+  status: outdated
+  summary: Centralized version control system (Perl bindings) (manual pages)
+  licenses:
+    - Apache-2.0
+- repo: chimera
+  subrepo: main
+  srcname: subversion
+  binname: subversion-tools
+  visiblename: subversion-tools
+  version: 1.14.5
+  origversion: 1.14.5-r2
+  status: outdated
+  summary: Centralized version control system (extra tools)
+  licenses:
+    - Apache-2.0
+- repo: chromebrew
+  srcname: subversion
+  visiblename: subversion
+  version: 1.15.0
+  origversion: null
+  status: newest
+  summary: Subversion is an open source version control system.
+  licenses:
+    - Apache-2.0, BSD, MIT, BSD-2, FSFAP and unicode
 - repo: debian_13
   subrepo: trixie/main
   srcname: subversion
@@ -1629,13 +1643,13 @@
   categories:
     - Unspecified
 - repo: freebsd
-  srcname: devel/ruby-subversion
-  binname: ruby-subversion
-  visiblename: devel/ruby-subversion
+  srcname: devel/p5-subversion
+  binname: p5-subversion
+  visiblename: devel/p5-subversion
   version: 1.15.0
   origversion: null
   status: newest
-  summary: Ruby bindings for Apache Subversion
+  summary: Perl bindings for Apache Subversion
   maintainers:
     - michaelo@apache.org
   categories:
@@ -1881,7 +1895,7 @@
     - subversion-tools
   visiblename: subversion
   version: 1.15.0
-  origversion: 1.15.0-3.fc46
+  origversion: 1.15.0-4.fc46
   status: newest
   summary: A Modern Concurrent Version Control System
   licenses:
@@ -1903,37 +1917,37 @@
   categories:
     - Unspecified
 - repo: freebsd
-  srcname: www/mod_subversion
-  binname: ap24-mod_subversion
-  visiblename: www/mod_subversion
+  srcname: devel/py-subversion
+  binname: py312-subversion
+  visiblename: devel/py-subversion
   version: 1.15.0
   origversion: null
   status: newest
-  summary: Apache HTTP Server modules for Apache Subversion
-  maintainers:
-    - michaelo@apache.org
-  categories:
-    - www
-- repo: freebsd
-  srcname: devel/java-subversion
-  binname: java-subversion
-  visiblename: devel/java-subversion
-  version: 1.15.0
-  origversion: null
-  status: newest
-  summary: Java bindings for Apache Subversion
+  summary: Python bindings for Apache Subversion
   maintainers:
     - michaelo@apache.org
   categories:
     - devel
 - repo: freebsd
-  srcname: devel/p5-subversion
-  binname: p5-subversion
-  visiblename: devel/p5-subversion
+  srcname: devel/ruby-subversion
+  binname: ruby-subversion
+  visiblename: devel/ruby-subversion
   version: 1.15.0
   origversion: null
   status: newest
-  summary: Perl bindings for Apache Subversion
+  summary: Ruby bindings for Apache Subversion
+  maintainers:
+    - michaelo@apache.org
+  categories:
+    - devel
+- repo: freebsd
+  srcname: devel/subversion
+  binname: subversion
+  visiblename: devel/subversion
+  version: 1.15.0
+  origversion: 1.15.0_2
+  status: newest
+  summary: Apache Subversion is a full-featured version control system
   maintainers:
     - michaelo@apache.org
   categories:
@@ -1951,13 +1965,13 @@
   categories:
     - security
 - repo: freebsd
-  srcname: devel/py-subversion
-  binname: py312-subversion
-  visiblename: devel/py-subversion
+  srcname: devel/java-subversion
+  binname: java-subversion
+  visiblename: devel/java-subversion
   version: 1.15.0
   origversion: null
   status: newest
-  summary: Python bindings for Apache Subversion
+  summary: Java bindings for Apache Subversion
   maintainers:
     - michaelo@apache.org
   categories:
@@ -1985,17 +1999,17 @@
   categories:
     - vcs
 - repo: freebsd
-  srcname: devel/subversion
-  binname: subversion
-  visiblename: devel/subversion
+  srcname: www/mod_subversion
+  binname: ap24-mod_subversion
+  visiblename: www/mod_subversion
   version: 1.15.0
-  origversion: 1.15.0_2
+  origversion: null
   status: newest
-  summary: Apache Subversion is a full-featured version control system
+  summary: Apache HTTP Server modules for Apache Subversion
   maintainers:
     - michaelo@apache.org
   categories:
-    - devel
+    - www
 - repo: freebsd
   srcname: devel/subversion-lts
   binname: subversion-lts
@@ -2551,18 +2565,6 @@
     - stsp@openbsd.org
   categories:
     - devel
-- repo: pkgsrc_2026_3
-  srcname: devel/p5-subversion
-  binname: p5-subversion
-  visiblename: devel/p5-subversion
-  version: 1.14.5
-  origversion: 1.14.5nb4
-  status: outdated
-  summary: Perl bindings for Subversion
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
 - repo: openeuler_25_03
   srcname: subversion
   binnames:
@@ -2713,7 +2715,7 @@
     - subversion-bash-completion
   visiblename: subversion
   version: 1.14.5
-  origversion: 1.14.5-6.2
+  origversion: 1.14.5-6.3
   status: outdated
   summary: Subversion version control system
   licenses:
@@ -2745,7 +2747,7 @@
   categories:
     - net
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: subversion
   binnames:
     - subversion
@@ -2767,7 +2769,7 @@
   categories:
     - vcs
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: subversion
   binnames:
     - subversion
@@ -2797,6 +2799,30 @@
   summary: A Concurrent Versioning System
   categories:
     - Development/Tools
+- repo: pkgsrc_2026_2
+  srcname: www/ap2-subversion
+  binname: ap24-subversion
+  visiblename: www/ap2-subversion
+  version: 1.14.5
+  origversion: 1.14.5nb2
+  status: outdated
+  summary: WebDAV server (Apache module) for Subversion
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
+- repo: pkgsrc_2026_2
+  srcname: devel/java-subversion
+  binname: java-subversion
+  visiblename: devel/java-subversion
+  version: 1.14.5
+  origversion: 1.14.5nb2
+  status: outdated
+  summary: Java bindings for Subversion
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
 - repo: pkgsrc_2026_2
   srcname: devel/p5-subversion
   binname: p5-subversion
@@ -2857,19 +2883,7 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
-- repo: pkgsrc_current
-  srcname: devel/ruby-subversion
-  binname: ruby34-subversion
-  visiblename: devel/ruby-subversion
-  version: 1.14.5
-  origversion: 1.14.5nb3
-  status: outdated
-  summary: Ruby bindings for Subversion
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
-- repo: pkgsrc_2026_2
+- repo: pkgsrc_2026_3
   srcname: www/ap2-subversion
   binname: ap24-subversion
   visiblename: www/ap2-subversion
@@ -2881,7 +2895,7 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
-- repo: pkgsrc_2026_2
+- repo: pkgsrc_2026_3
   srcname: devel/java-subversion
   binname: java-subversion
   visiblename: devel/java-subversion
@@ -2889,6 +2903,18 @@
   origversion: 1.14.5nb2
   status: outdated
   summary: Java bindings for Subversion
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
+- repo: pkgsrc_2026_3
+  srcname: devel/p5-subversion
+  binname: p5-subversion
+  visiblename: devel/p5-subversion
+  version: 1.14.5
+  origversion: 1.14.5nb4
+  status: outdated
+  summary: Perl bindings for Subversion
   maintainers:
     - pkgsrc-users@netbsd.org
   categories:
@@ -2941,54 +2967,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
-- repo: pkgsrc_2026_3
-  srcname: www/ap2-subversion
-  binname: ap24-subversion
-  visiblename: www/ap2-subversion
-  version: 1.14.5
-  origversion: 1.14.5nb2
-  status: outdated
-  summary: WebDAV server (Apache module) for Subversion
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
-- repo: pkgsrc_2026_3
-  srcname: devel/java-subversion
-  binname: java-subversion
-  visiblename: devel/java-subversion
-  version: 1.14.5
-  origversion: 1.14.5nb2
-  status: outdated
-  summary: Java bindings for Subversion
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
-- repo: pkgsrc_current
-  srcname: www/ap2-subversion
-  binname: ap24-subversion
-  visiblename: www/ap2-subversion
-  version: 1.14.5
-  origversion: 1.14.5nb3
-  status: outdated
-  summary: WebDAV server (Apache module) for Subversion
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
-- repo: pkgsrc_current
-  srcname: devel/java-subversion
-  binname: java-subversion
-  visiblename: devel/java-subversion
-  version: 1.14.5
-  origversion: 1.14.5nb3
-  status: outdated
-  summary: Java bindings for Subversion
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
 - repo: pkgsrc_current
   srcname: devel/p5-subversion
   binname: p5-subversion
@@ -3014,6 +2992,18 @@
   categories:
     - devel
 - repo: pkgsrc_current
+  srcname: devel/ruby-subversion
+  binname: ruby34-subversion
+  visiblename: devel/ruby-subversion
+  version: 1.14.5
+  origversion: 1.14.5nb3
+  status: outdated
+  summary: Ruby bindings for Subversion
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
+- repo: pkgsrc_current
   srcname: devel/subversion
   binname: subversion
   visiblename: devel/subversion
@@ -3033,6 +3023,30 @@
   origversion: 1.14.5nb3
   status: outdated
   summary: Version control system, base programs and libraries
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
+- repo: pkgsrc_current
+  srcname: www/ap2-subversion
+  binname: ap24-subversion
+  visiblename: www/ap2-subversion
+  version: 1.14.5
+  origversion: 1.14.5nb3
+  status: outdated
+  summary: WebDAV server (Apache module) for Subversion
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
+- repo: pkgsrc_current
+  srcname: devel/java-subversion
+  binname: java-subversion
+  visiblename: devel/java-subversion
+  version: 1.14.5
+  origversion: 1.14.5nb3
+  status: outdated
+  summary: Java bindings for Subversion
   maintainers:
     - pkgsrc-users@netbsd.org
   categories:
@@ -3428,28 +3442,6 @@
     - libsvn-perl
     - ruby-svn
   visiblename: subversion
-  version: 1.14.5
-  origversion: 1.14.5-6build4
-  status: outdated
-  maintainers:
-    - jamessan@debian.org
-  categories:
-    - universe/devel
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
-  srcname: subversion
-  binnames:
-    - subversion
-    - libsvn1
-    - libsvn-dev
-    - libsvn-doc
-    - libapache2-mod-svn
-    - python3-subversion
-    - subversion-tools
-    - libsvn-java
-    - libsvn-perl
-    - ruby-svn
-  visiblename: subversion
   version: 1.15.0
   origversion: 1.15.0-3
   status: newest
@@ -3595,39 +3587,65 @@
   summary: advanced version control system
   licenses:
     - Apache License 2.0
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: subversion
+  visiblename: subversion
+  version: 1.14.1
+  origversion: 1.14.1-1.module+el8.4.0+9885+2150d1b0
+  status: outdated
+  summary: A Modern Concurrent Version Control System
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: subversion
+  visiblename: subversion
+  version: 1.14.1
+  origversion: 1.14.1-2.module+el8.6.0+15201+2f551d15
+  status: outdated
+  summary: A Modern Concurrent Version Control System
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
-  version: 1.6.19
-  origversion: 1.6.19-1
+  version: 1.5.5
+  origversion: 1.5.5-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
-  version: 1.6.23
-  origversion: 1.6.23-1
+  version: 1.5.6
+  origversion: 1.5.6-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
-  version: 1.7.0
-  origversion: 1.7.0-2
+  version: 1.5.6
+  origversion: 1.5.6-2
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
-  version: 1.7.0
-  origversion: 1.7.0-3
+  version: 1.5.7
+  origversion: 1.5.7-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
-  version: 1.7.10
-  origversion: 1.7.10-1
+  version: 1.5.9
+  origversion: 1.5.9-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3640,8 +3658,43 @@
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
-  version: 1.7.9
-  origversion: 1.7.9-1
+  version: 1.6.1
+  origversion: 1.6.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: subversion
+  visiblename: subversion
+  version: 1.6.12
+  origversion: 1.6.12-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: subversion
+  visiblename: subversion
+  version: 1.6.15
+  origversion: 1.6.15-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: subversion
+  visiblename: subversion
+  version: 1.6.16
+  origversion: 1.6.16-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: subversion
+  visiblename: subversion
+  version: 1.6.17
+  origversion: 1.6.17-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: subversion
+  visiblename: subversion
+  version: 1.6.18
+  origversion: 1.6.18-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3651,49 +3704,18 @@
   origversion: 1.6.18-2
   status: legacy
   vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
+- repo: aix_osp
   srcname: subversion
-  binname: subversion
   visiblename: subversion
-  version: 1.14.0
-  origversion: null
+  version: 1.6.21
+  origversion: 1.6.21-1
   status: legacy
   vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
+- repo: aix_osp
   srcname: subversion
-  binname: subversion
   visiblename: subversion
-  version: 1.8.5
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: subversion
-  binname: subversion
-  visiblename: subversion
-  version: 1.9.6
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_32
-  srcname: subversion
-  binname: subversion
-  visiblename: subversion
-  version: 1.9.6
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: subversion
-  binname: subversion
-  visiblename: subversion
-  version: 1.14.0
-  origversion: null
+  version: 1.6.19
+  origversion: 1.6.19-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3713,15 +3735,15 @@
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
-  version: 1.6.21
-  origversion: 1.6.21-1
+  version: 1.6.2
+  origversion: 1.6.2-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
-  version: 1.6.2
-  origversion: 1.6.2-1
+  version: 1.6.23
+  origversion: 1.6.23-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3736,13 +3758,6 @@
   visiblename: subversion
   version: 1.6.4
   origversion: 1.6.4-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: subversion
-  visiblename: subversion
-  version: 1.6.5
-  origversion: 1.6.5-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3771,6 +3786,20 @@
   visiblename: subversion
   version: 1.7.0
   origversion: 1.7.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: subversion
+  visiblename: subversion
+  version: 1.7.0
+  origversion: 1.7.0-3
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: subversion
+  visiblename: subversion
+  version: 1.7.10
+  origversion: 1.7.10-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3846,6 +3875,13 @@
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: subversion
+  visiblename: subversion
   version: 1.7.4
   origversion: 1.7.4-1
   status: legacy
@@ -3888,8 +3924,8 @@
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
-  version: 1.8.1
-  origversion: 1.8.1-1
+  version: 1.7.7
+  origversion: 1.7.7-2
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3902,8 +3938,8 @@
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
-  version: 1.7.7
-  origversion: 1.7.7-2
+  version: 1.7.8
+  origversion: 1.7.8-2
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3916,8 +3952,8 @@
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
-  version: 1.7.8
-  origversion: 1.7.8-2
+  version: 1.7.9
+  origversion: 1.7.9-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3931,14 +3967,14 @@
   srcname: subversion
   visiblename: subversion
   version: 1.8.10
-  origversion: 1.8.10-2
+  origversion: 1.8.10-1
   status: outdated
   vulnerable: true
 - repo: aix_osp
   srcname: subversion
   visiblename: subversion
   version: 1.8.10
-  origversion: 1.8.10-1
+  origversion: 1.8.10-2
   status: outdated
   vulnerable: true
 - repo: aix_osp
@@ -3976,51 +4012,11 @@
   origversion: 1.8.9-1
   status: legacy
   vulnerable: true
-- repo: aix_osp
-  srcname: subversion
-  visiblename: subversion
-  version: 1.5.7
-  origversion: 1.5.7-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: subversion
-  visiblename: subversion
-  version: 1.5.9
-  origversion: 1.5.9-1
-  status: legacy
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: subversion
-  visiblename: subversion
-  version: 1.14.1
-  origversion: 1.14.1-1.module+el8.4.0+9885+2150d1b0
-  status: outdated
-  summary: A Modern Concurrent Version Control System
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: subversion
-  visiblename: subversion
-  version: 1.14.1
-  origversion: 1.14.1-2.module+el8.6.0+15201+2f551d15
-  status: outdated
-  summary: A Modern Concurrent Version Control System
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: npackd_stable
   srcname: org.apache.subversion.Subversion
   binname: org.apache.subversion.Subversion
   visiblename: Subversion
-  version: 1.9.6
+  version: 1.9.2
   origversion: null
   status: legacy
   licenses:
@@ -4028,85 +4024,17 @@
   categories:
     - Development
   vulnerable: true
-- repo: aix_osp
-  srcname: subversion
-  visiblename: subversion
-  version: 1.6.12
-  origversion: 1.6.12-1
+- repo: npackd_stable
+  srcname: org.apache.subversion.Subversion
+  binname: org.apache.subversion.Subversion
+  visiblename: Subversion
+  version: 1.8.5.1
+  origversion: null
   status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: subversion
-  visiblename: subversion
-  version: 1.6.15
-  origversion: 1.6.15-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: subversion
-  visiblename: subversion
-  version: 1.6.16
-  origversion: 1.6.16-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: subversion
-  visiblename: subversion
-  version: 1.6.17
-  origversion: 1.6.17-1
-  status: legacy
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: subversion
-  visiblename: subversion
-  version: 1.10.2
-  origversion: 1.10.2-5.module_el8.7.0+3347+7c020dc9
-  status: legacy
-  summary: A Modern Concurrent Version Control System
-  maintainers:
-    - packager@almalinux.org
   licenses:
-    - ASL 2.0
+    - Apache License 2.0
   categories:
-    - Development/Tools
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: subversion
-  visiblename: subversion
-  version: 1.14.1
-  origversion: 1.14.1-2.module_el8.6.0+2912+eb1cdf5a
-  status: outdated
-  summary: A Modern Concurrent Version Control System
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: subversion
-  visiblename: subversion
-  version: 1.14.1
-  origversion: 1.14.1-2.module_el8.6.0+3253+eb1cdf5a
-  status: outdated
-  summary: A Modern Concurrent Version Control System
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: aix_osp
-  srcname: subversion
-  visiblename: subversion
-  version: 1.6.18
-  origversion: 1.6.18-1
-  status: legacy
+    - Development
   vulnerable: true
 - repo: adelie_current
   subrepo: user
@@ -4248,33 +4176,50 @@
   origversion: 1.5.2-1
   status: legacy
   vulnerable: true
-- repo: aix_osp
+- repo: almalinux_8
+  subrepo: AppStream
   srcname: subversion
   visiblename: subversion
-  version: 1.5.4
-  origversion: 1.5.4-1
+  version: 1.10.2
+  origversion: 1.10.2-5.module_el8.7.0+3347+7c020dc9
   status: legacy
+  summary: A Modern Concurrent Version Control System
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Development/Tools
   vulnerable: true
-- repo: aix_osp
+- repo: almalinux_8
+  subrepo: AppStream
   srcname: subversion
   visiblename: subversion
-  version: 1.5.5
-  origversion: 1.5.5-1
-  status: legacy
+  version: 1.14.1
+  origversion: 1.14.1-2.module_el8.6.0+2912+eb1cdf5a
+  status: outdated
+  summary: A Modern Concurrent Version Control System
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: almalinux_8
+  subrepo: AppStream
   srcname: subversion
   visiblename: subversion
-  version: 1.5.6
-  origversion: 1.5.6-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: subversion
-  visiblename: subversion
-  version: 1.5.6
-  origversion: 1.5.6-2
-  status: legacy
+  version: 1.14.1
+  origversion: 1.14.1-2.module_el8.6.0+3253+eb1cdf5a
+  status: outdated
+  summary: A Modern Concurrent Version Control System
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: almalinux_9
   subrepo: AppStream
@@ -4732,6 +4677,18 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.subversion.Subversion
+  binname: org.apache.subversion.Subversion
+  visiblename: Subversion
+  version: 1.8.9
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
 - repo: cygwin
   srcname: subversion
   binname: subversion
@@ -4880,18 +4837,28 @@
   categories:
     - Devel
   vulnerable: true
-- repo: nix_stable_24_05
+- repo: debian_11
+  subrepo: bullseye/main
   srcname: subversion
+  binnames:
+    - subversion
+    - libsvn1
+    - libsvn-dev
+    - libsvn-doc
+    - libapache2-mod-svn
+    - python3-subversion
+    - subversion-tools
+    - libsvn-java
+    - libsvn-perl
+    - ruby-svn
   visiblename: subversion
-  version: 1.14.3
-  origversion: null
+  version: 1.14.1
+  origversion: 1.14.1-3+deb11u1
   status: outdated
-  summary: A version control system intended to be a compelling replacement for CVS in the open source community
   maintainers:
-    - edolstra+nixpkgs@gmail.com
-    - jason@oconal.id.au
-  licenses:
-    - Apache-2.0
+    - jamessan@debian.org
+  categories:
+    - vcs
   vulnerable: true
 - repo: debian_11
   subrepo: bullseye-security/main
@@ -4916,28 +4883,17 @@
   categories:
     - vcs
   vulnerable: true
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: subversion
-  binnames:
-    - subversion
-    - libsvn1
-    - libsvn-dev
-    - libsvn-doc
-    - libapache2-mod-svn
-    - python3-subversion
-    - subversion-tools
-    - libsvn-java
-    - libsvn-perl
-    - ruby-svn
-  visiblename: subversion
-  version: 1.14.1
-  origversion: 1.14.1-3+deb11u1
-  status: outdated
-  maintainers:
-    - jamessan@debian.org
+- repo: npackd_stable
+  srcname: org.apache.subversion.Subversion
+  binname: org.apache.subversion.Subversion
+  visiblename: Subversion
+  version: 1.8.10
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
   categories:
-    - vcs
+    - Development
   vulnerable: true
 - repo: debian_12
   subrepo: bookworm/main
@@ -4997,18 +4953,6 @@
     - ASL 2.0
   categories:
     - Development/Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.subversion.Subversion
-  binname: org.apache.subversion.Subversion
-  visiblename: Subversion
-  version: 1.9.5
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
   vulnerable: true
 - repo: eurolinux_9
   subrepo: appstream
@@ -5215,6 +5159,64 @@
   origversion: null
   status: outdated
   vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: subversion
+  binname: subversion
+  visiblename: subversion
+  version: 1.14.0
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: subversion
+  binname: subversion
+  visiblename: subversion
+  version: 1.8.5
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: subversion
+  binname: subversion
+  visiblename: subversion
+  version: 1.9.6
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: subversion
+  binname: subversion
+  visiblename: subversion
+  version: 1.9.6
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: subversion
+  binname: subversion
+  visiblename: subversion
+  version: 1.14.0
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: subversion
+  visiblename: subversion
+  version: 1.14.3
+  origversion: null
+  status: outdated
+  summary: A version control system intended to be a compelling replacement for CVS in the open source community
+  maintainers:
+    - edolstra+nixpkgs@gmail.com
+    - jason@oconal.id.au
+  licenses:
+    - Apache-2.0
+  vulnerable: true
 - repo: nix_stable_24_05
   srcname: subversionClient
   visiblename: subversion-client
@@ -5412,42 +5414,6 @@
   srcname: org.apache.subversion.Subversion
   binname: org.apache.subversion.Subversion
   visiblename: Subversion
-  version: 1.8.5.1
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.subversion.Subversion
-  binname: org.apache.subversion.Subversion
-  visiblename: Subversion
-  version: 1.8.9
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.subversion.Subversion
-  binname: org.apache.subversion.Subversion
-  visiblename: Subversion
-  version: 1.8.10
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.subversion.Subversion
-  binname: org.apache.subversion.Subversion
-  visiblename: Subversion
   version: 1.8.11
   origversion: null
   status: legacy
@@ -5472,18 +5438,6 @@
   srcname: org.apache.subversion.Subversion
   binname: org.apache.subversion.Subversion
   visiblename: Subversion
-  version: 1.9.2
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.subversion.Subversion
-  binname: org.apache.subversion.Subversion
-  visiblename: Subversion
   version: 1.9.3
   origversion: null
   status: legacy
@@ -5497,6 +5451,30 @@
   binname: org.apache.subversion.Subversion
   visiblename: Subversion
   version: 1.9.4
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.subversion.Subversion
+  binname: org.apache.subversion.Subversion
+  visiblename: Subversion
+  version: 1.9.5
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.subversion.Subversion
+  binname: org.apache.subversion.Subversion
+  visiblename: Subversion
+  version: 1.9.6
   origversion: null
   status: legacy
   licenses:
@@ -6142,11 +6120,11 @@
     - Unspecified
   vulnerable: true
 - repo: opensuse_leap_15_6
-  subrepo: main/oss
+  subrepo: updates/sle
   srcname: subversion
   visiblename: subversion
   version: 1.14.1
-  origversion: 1.14.1-150400.3.8
+  origversion: 1.14.1-150400.5.3.1
   status: outdated
   summary: Subversion version control system
   licenses:
@@ -6155,11 +6133,11 @@
     - Unspecified
   vulnerable: true
 - repo: opensuse_leap_15_6
-  subrepo: updates/sle
+  subrepo: main/oss
   srcname: subversion
   visiblename: subversion
   version: 1.14.1
-  origversion: 1.14.1-150400.5.3.1
+  origversion: 1.14.1-150400.3.8
   status: outdated
   summary: Subversion version control system
   licenses:
@@ -6205,6 +6183,19 @@
     - val.kulkov@gmail.com
   categories:
     - net
+  vulnerable: true
+- repo: ubi_8
+  subrepo: appstream
+  srcname: subversion
+  visiblename: subversion
+  version: 1.10.2
+  origversion: 1.10.2-5.module+el8.6.0+15157+188c9801
+  status: legacy
+  summary: A Modern Concurrent Version Control System
+  licenses:
+    - ASL 2.0
+  categories:
+    - Development/Tools
   vulnerable: true
 - repo: os4depot
   binname: development/utility/subversion.lha
@@ -6374,19 +6365,6 @@
   summary: A Modern Concurrent Version Control System
   maintainers:
     - releng@rockylinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: ubi_8
-  subrepo: appstream
-  srcname: subversion
-  visiblename: subversion
-  version: 1.14.1
-  origversion: 1.14.1-2.module+el8.7.0+15203+76baa818
-  status: outdated
-  summary: A Modern Concurrent Version Control System
   licenses:
     - ASL 2.0
   categories:
@@ -6591,43 +6569,14 @@
   subrepo: appstream
   srcname: subversion
   visiblename: subversion
-  version: 1.10.2
-  origversion: 1.10.2-5.module+el8.6.0+15157+188c9801
-  status: legacy
+  version: 1.14.1
+  origversion: 1.14.1-2.module+el8.7.0+15203+76baa818
+  status: outdated
   summary: A Modern Concurrent Version Control System
   licenses:
     - ASL 2.0
   categories:
-    - Development/Tools
-  vulnerable: true
-- repo: ubuntu_14_04
-  subrepo: trusty-updates/main
-  srcname: subversion
-  binnames:
-    - subversion
-    - subversion-dbg
-    - libsvn1
-    - libsvn-dev
-    - libsvn-doc
-    - libapache2-mod-svn
-    - libapache2-svn
-    - python-subversion
-    - python-subversion-dbg
-    - subversion-tools
-    - libsvn-java
-    - libsvn-perl
-    - ruby-svn
-    - libsvn-ruby1.8
-  visiblename: subversion
-  version: 1.8.8
-  origversion: 1.8.8-1ubuntu3.3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - jamessan@debian.org
-    - troyh@debian.org
-  categories:
-    - devel
+    - Unspecified
   vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty/main
@@ -6658,8 +6607,8 @@
   categories:
     - devel
   vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial-updates/main
+- repo: ubuntu_14_04
+  subrepo: trusty-updates/main
   srcname: subversion
   binnames:
     - subversion
@@ -6677,12 +6626,13 @@
     - ruby-svn
     - libsvn-ruby1.8
   visiblename: subversion
-  version: 1.9.3
-  origversion: 1.9.3-2ubuntu1.3
+  version: 1.8.8
+  origversion: 1.8.8-1ubuntu3.3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
     - jamessan@debian.org
+    - troyh@debian.org
   categories:
     - devel
   vulnerable: true
@@ -6714,29 +6664,33 @@
   categories:
     - devel
   vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic-updates/universe
+- repo: ubuntu_16_04
+  subrepo: xenial-updates/main
   srcname: subversion
   binnames:
     - subversion
+    - subversion-dbg
     - libsvn1
     - libsvn-dev
     - libsvn-doc
     - libapache2-mod-svn
+    - libapache2-svn
     - python-subversion
     - python-subversion-dbg
     - subversion-tools
     - libsvn-java
     - libsvn-perl
     - ruby-svn
+    - libsvn-ruby1.8
   visiblename: subversion
-  version: 1.9.7
-  origversion: 1.9.7-4ubuntu1.1
+  version: 1.9.3
+  origversion: 1.9.3-2ubuntu1.3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - jamessan@debian.org
   categories:
-    - universe/devel
+    - devel
   vulnerable: true
 - repo: ubuntu_18_04
   subrepo: bionic/universe
@@ -6762,8 +6716,8 @@
   categories:
     - universe/devel
   vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal-updates/universe
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/universe
   srcname: subversion
   binnames:
     - subversion
@@ -6772,13 +6726,14 @@
     - libsvn-doc
     - libapache2-mod-svn
     - python-subversion
+    - python-subversion-dbg
     - subversion-tools
     - libsvn-java
     - libsvn-perl
     - ruby-svn
   visiblename: subversion
-  version: 1.13.0
-  origversion: 1.13.0-3ubuntu0.2
+  version: 1.9.7
+  origversion: 1.9.7-4ubuntu1.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -6805,6 +6760,29 @@
   status: outdated
   maintainers:
     - jamessan@debian.org
+  categories:
+    - universe/devel
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal-updates/universe
+  srcname: subversion
+  binnames:
+    - subversion
+    - libsvn1
+    - libsvn-dev
+    - libsvn-doc
+    - libapache2-mod-svn
+    - python-subversion
+    - subversion-tools
+    - libsvn-java
+    - libsvn-perl
+    - ruby-svn
+  visiblename: subversion
+  version: 1.13.0
+  origversion: 1.13.0-3ubuntu0.2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/devel
   vulnerable: true
