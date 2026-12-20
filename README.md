@@ -41,7 +41,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 655 · **Forks**: 201 · **Open issues**: 0 · **Contributors**: 36
+- **Stars**: 656 · **Forks**: 201 · **Open issues**: 0 · **Contributors**: 36
 
 ## Totals (cumulative)
 
@@ -51,12 +51,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 28 |
-| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 0 | 29 |
-| 90d | 2026-09-20 | 0 | 0 | 0 | 0 | 0 | 35 |
-| last180d | 2026-06-22 | 0 | 0 | 0 | 0 | 0 | 106 |
-| 360d | 2025-12-24 | 0 | 0 | 0 | 0 | 0 | 369 |
-| last720d | 2024-12-29 | 0 | 0 | 3 | 0 | 0 | 908 |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 28 |
+| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 29 |
+| 90d | 2026-09-21 | 0 | 0 | 0 | 0 | 0 | 35 |
+| last180d | 2026-06-23 | 0 | 0 | 0 | 0 | 0 | 101 |
+| 360d | 2025-12-25 | 0 | 0 | 0 | 0 | 0 | 349 |
+| last720d | 2024-12-30 | 0 | 0 | 3 | 0 | 0 | 908 |
 
 ## Distribution status
 
@@ -86,4 +86,4 @@ Install metadata for subversion lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:21:44Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:11:05Z._
