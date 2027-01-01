@@ -31,8 +31,8 @@ Overall score: **4.5 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -45,18 +45,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 3 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 61785
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 3 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 61786
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 29 |
-| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 34 |
-| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 40 |
-| last180d | 2026-07-04 | 0 | 0 | 0 | 0 | 0 | 85 |
-| 360d | 2026-01-05 | 0 | 0 | 0 | 0 | 0 | 306 |
-| last720d | 2025-01-10 | 0 | 0 | 3 | 0 | 0 | 910 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 30 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 35 |
+| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 41 |
+| last180d | 2026-07-05 | 0 | 0 | 0 | 0 | 0 | 86 |
+| 360d | 2026-01-06 | 0 | 0 | 0 | 0 | 0 | 307 |
+| last720d | 2025-01-11 | 0 | 0 | 3 | 0 | 0 | 911 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for subversion lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:35:19Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:04:15Z._
